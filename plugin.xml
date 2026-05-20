@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Plugin>
+  <Name>Teleportation2</Name>
+  <Version>1.0.0</Version>
+  <Author>MARU</Author>
+  <Description>TPA system with cooldown, delay, whitelist/blacklist, combat/raid mode and effects.</Description>
+  <Assembly>Teleportation2.dll</Assembly>
+  <MainClass>Teleportation2.Main</MainClass>
+  <Dependencies>
+    <Dependency>Rocket.Core</Dependency>
+    <Dependency>Rocket.Unturned</Dependency>
+    <Dependency>Assembly-CSharp</Dependency>
+  </Dependencies>
+</Plugin>
